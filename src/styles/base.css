@@ -142,12 +142,3 @@ a:hover {
     font-weight: 500;
     font-size: var(--step-font-1);
 }
-
-.subheader {
-    font-style: italic;
-    display: block;
-    font-size: var(--step-font--1);
-    font-weight: normal;
-    margin-block-start: var(--space-xs);
-    color: var(--color-dark-lighter);
-}
