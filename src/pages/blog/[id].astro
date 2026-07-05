@@ -19,3 +19,21 @@ const { Content } = await render(post);
         <Content />
     </div>
 </Layout>
+
+<style is:global>
+    
+    blockquote {
+        position: relative;
+        padding-inline-start: var(--space-s);
+        padding-block: var(--space-m);
+        font-style: italic;
+        &::before {
+            position: absolute;
+            content: '';
+            top: 0;
+            bottom: 0;
+            left: 0;
+            border: 3px solid var(--transparent-secondary-color);
+        }
+    }
+</style>

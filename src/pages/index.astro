@@ -5,7 +5,8 @@ import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import WavingHand from "../components/WavingHand.astro";
 
-const posts = await getCollection('blog')
+const posts = await getCollection("blog");
+const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 ---
 
 <Layout>
@@ -24,20 +25,22 @@ const posts = await getCollection('blog')
 			</div>
 			<h1><WavingHand /> Hey, I'm Casey</h1>
 			<p>
-				I'm a front-end web developer living in <b>Portland, OR</b>. I spend my
-				free time cycling, listening to music and hanging out with my
-				cat, Monad. I currently build web experiences for the fashion
-				focus category at <a href="www.ebay.com">eBay 🛍️</a>.
+				I'm a front-end web developer living in <b>Portland, OR</b>. I
+				spend my free time cycling, listening to music and hanging out
+				with my cat, Monad. I currently build web experiences for the
+				fashion focus category at <a href="www.ebay.com">eBay 🛍️</a>.
 			</p>
 			<p>
-				Previously, I worked on web performance at <a href="www.rei.com">REI 🌲</a>
+				Previously, I worked on web performance at <a href="www.rei.com"
+					>REI 🌲</a
+				>
 			</p>
 		</section>
 		<h2>Blog</h2>
 		<ul class="flow">
 			{
-				posts.map(post => (
-					<li>
+				sortedPosts.map((post) => (
+					<li class="flow">
 						<a href={`/blog/${post.id}`}>{post.data.title}</a>
 						<p class="subheader">{post.data.description}</p>
 					</li>
@@ -46,3 +49,14 @@ const posts = await getCollection('blog')
 		</ul>
 	</main>
 </Layout>
+
+<style>
+	.subheader {
+		font-style: italic;
+		display: block;
+		font-size: var(--step-font--1);
+		font-weight: normal;
+		color: var(--color-dark-lighter);
+		--flow-space: var(--space-xs);
+	}
+</style>
