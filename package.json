@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@fontsource-variable/nunito": "^5.1.0",
+    "allo-font": "^1.0.3",
     "astro": "^7.0.6"
   }
 }

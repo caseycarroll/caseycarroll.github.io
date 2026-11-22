@@ -36,7 +36,7 @@
 }
 
 .max-width-container {
-    /* temporary fix for CLS 
+    /* temporary fix for CLS
     max-width: 65ch; */
     max-width: 750px;
     margin-inline: auto;
@@ -49,7 +49,7 @@ body {
     background: var(--color-light);
     color: var(--color-dark);
     padding-inline: 2em;
-    font-family: 'Nunito Variable', system-ui;
+    font-family: 'Allo', system-ui;
     font-size: var(--step-font-0);
     line-height: 1.5;
     overflow-y: scroll;
@@ -59,9 +59,10 @@ h1,
 h2,
 h3,
 h4 {
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1.1;
     text-wrap: balance;
+    font-variation-settings: "ROND" 75;
 }
 
 h1 {
