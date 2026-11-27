@@ -4,9 +4,15 @@ import aviImg from "../assets/avi.jpg";
 import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import WavingHand from "../components/WavingHand.astro";
+import Status from "../components/Status.astro";
 
 const posts = await getCollection("blog");
 const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+
+const courses = await getCollection("courses");
+const sortedCourses = courses
+  .toSorted((a) => a.data.status === 'in-progress' ? 1 : -1)
+  .toSorted((a, b) => a.data.name.localeCompare(b.data.name))
 ---
 
 <Layout>
@@ -20,16 +26,20 @@ const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDa
 					densities={[1, 2]}
 					alt={"test image"}
 					class="avatar"
-					loading={"eager"}
 				/>
 			</div>
-			<h1><WavingHand /> Hey, I'm Casey</h1>
+			<h1>Casey Carroll</h1>
 			<p>
-				I'm a Staff Design Engineer living in Portland, OR. I work on eBay's Design System, <a href="https://playbook.ebay.com/">Evo.</a> Outside of work, I spend lots of time cycling, listening to music and hanging out with my cat, Monad.
+				Staff Design Engineer located in Portland, OR. Professionally building on the web since 2017.
 			</p>
-			<p>
-				Previously, I led the web performance team at <a href="www.rei.com">REI 🌲</a
-				>
+			<p style="--flow-space: var(--space-l);">
+			    <b>Currently: </b> eBay's Design System, <a href="https://playbook.ebay.com/">Evo. 🛍️</a>
+			</p>
+			<p style="--flow-space: var(--space-xs);">
+				<b>Previously:</b> Web Performance at <a href="www.rei.com">REI. 🌲</a>
+			</p>
+			<p style="--flow-space: var(--space-xs);">
+				<b>Previously:</b> Account dashboard redesign at <a href="www.usaa.com">USAA. 🦅</a>
 			</p>
 		</section>
 		<h2>Blog</h2>
@@ -39,6 +49,17 @@ const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDa
 					<li class="flow">
 						<a href={`/blog/${post.id}`}>{post.data.title}</a>
 						<p class="subheader">{post.data.description}</p>
+					</li>
+				))
+			}
+		</ul>
+		<h2>Courses</h2>
+		<ul class="flow">
+		    {
+				sortedCourses.map((course) => (
+				    <li class="flow">
+						<a href={course.data.url}>{course.data.name}</a><span> by {course.data.author}</span>
+						<p><Status status={course.data.status} /></p>
 					</li>
 				))
 			}

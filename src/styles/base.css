@@ -3,7 +3,7 @@
     --color-dark-lighter: #464343;
     --color-dark-lightest: #bbb;
     --color-primary-transparent: hsla(189, 16%, 25%, 0.15);
-    --color-light: #f3f3f3;
+    --color-light: hsl(0deg, 0%, 99%);
     --color-primary: rgb(0, 128, 128);
     --color-secondary: rgb(211, 99, 247);
     --color-primary-light: rgb(209 239 239);
@@ -51,7 +51,7 @@ body {
     padding-inline: 2em;
     font-family: 'Allo', system-ui;
     font-size: var(--step-font-0);
-    line-height: 1.5;
+    line-height: 1.6;
     overflow-y: scroll;
 }
 
@@ -67,7 +67,7 @@ h4 {
 
 h1 {
     max-width: 25ch;
-    font-size: var(--step-font-4);
+    font-size: var(--step-font-5);
 }
 
 h2 {
@@ -103,10 +103,6 @@ ol {
 
 :is(a) {
     --flow-space: var(--space-s);
-}
-
-:is(h1, h2, h3, h4) + *:not(img, ul) {
-    --flow-space: var(--space-xs);
 }
 
 a {

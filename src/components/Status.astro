@@ -1,0 +1,47 @@
+---
+interface Props {
+	status: 'in-progress' | 'complete'
+}
+
+const { status } = Astro.props;
+const statusMsg = status === 'in-progress' ? `✏️ in progress` : `✅ complete`
+---
+
+<span class={`status ${status === 'in-progress' ? 'in-progress' : 'complete'}`}>
+    {statusMsg}
+</span>
+
+
+<style>
+.status {
+    --in-progress-bg-color: hsl(55deg 80% 90%);
+    --in-progress-border-color: hsl(55deg 80% 50%);
+    --in-progress-font-color: hsl(55deg 20% 30%);
+    --complete-bg-color: hsl(148deg, 40%, 80%);
+    --complete-border-color: hsl(148deg, 40%, 60%);
+    --complete-font-color: hsl(148deg, 20%, 25%);
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 0.2em 0.7em;
+    background-color: var(--status-bg-color);
+    border-color: var(--status-border-color);
+    color: var(--status-font-color);
+    font-size: var(--step-font--1);
+    font-variation-settings: "ROND" 100;
+    letter-spacing: 0.01em;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.status.in-progress {
+    --status-bg-color: var(--in-progress-bg-color);
+    --status-border-color: var(--in-progress-border-color);
+    --status-font-color: var(--in-progress-font-color);
+}
+
+.status.complete {
+    --status-bg-color: var(--complete-bg-color);
+    --status-border-color: var(--complete-border-color);
+    --status-font-color: var(--complete-font-color);
+}
+</style>

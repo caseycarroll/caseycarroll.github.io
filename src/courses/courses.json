@@ -1,0 +1,51 @@
+[
+  {
+    "id": "css-for-js",
+    "name": "CSS for JavaScript Developers",
+    "author": "Josh Comeau",
+    "status": "complete",
+    "url": "https://css-for-js.dev/"
+  },
+  {
+    "id": "whims-anim",
+    "name": "Whimsical Animations",
+    "author": "Josh Comeau",
+    "status": "in-progress",
+    "url": "https://whimsy.joshwcomeau.com/"
+  },
+  {
+    "id": "complete",
+    "name": "Complete CSS",
+    "author": "Andy Bell",
+    "status": "complete",
+    "url": "https://piccalil.li/complete-css"
+  },
+  {
+    "id": "js-for-everyone",
+    "name": "Javascript for Everyone",
+    "author": "Mat Marquis",
+    "status": "complete",
+    "url": "https://piccalil.li/javascript-for-everyone"
+  },
+  {
+    "id": "poetic-css",
+    "name": "Poetic CSS",
+    "author": "Miriam Suzanne",
+    "status": "in-progress",
+    "url": "https://courses.oddbird.net/poetic-css/"
+  },
+  {
+    "id": "layout-maestro",
+    "name": "Layout Maestro",
+    "author": "Ahmad Shadeed",
+    "status": "in-progress",
+    "url": "https://thelayoutmaestro.com/"
+  },
+  {
+    "id": "mindful-design",
+    "name": "Mindful Design",
+    "author": "Scott Riley",
+    "status": "in-progress",
+    "url": "https://mindfuldesign.xyz/"
+  }
+]
