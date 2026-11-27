@@ -14,3 +14,7 @@
     text-transform: uppercase;
     letter-spacing: 0.15ch;
 }
+
+.no-wrap {
+    text-wrap: nowrap;
+}
