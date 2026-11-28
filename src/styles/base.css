@@ -9,6 +9,7 @@
     --color-primary-light: rgb(209 239 239);
     --transparent-primary-color: rgb(0, 128, 128, 0.5);
     --transparent-secondary-color: rgb(211, 99, 247, 0.5);
+    --font-family-allo: 'Allo', system-ui;
     --step-font--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
     --step-font--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
     --step-font-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
@@ -52,7 +53,7 @@ body {
     background: var(--color-light);
     color: var(--color-dark);
     padding-inline: 2em;
-    font-family: 'Allo', system-ui;
+    font-family: system-ui;
     font-size: var(--step-font-0);
     line-height: 1.6;
     overflow-y: scroll;
@@ -62,29 +63,34 @@ h1,
 h2,
 h3,
 h4 {
+    font-family: var(--font-family-allo);
     font-weight: 600;
     line-height: 1.1;
     text-wrap: balance;
-    font-variation-settings: "ROND" 75;
+    max-width: 20ch;
+}
+
+b {
+    font-family: var(--font-family-allo);
+    color: var(--color-dark-lighter);
 }
 
 h1 {
-    max-width: 25ch;
+    font-weight: 800;
     font-size: var(--step-font-5);
+    letter-spacing: 0.005em;
 }
 
 h2 {
-    max-width: 25ch;
-    font-size: var(--step-font-3);
-}
-
-h3 {
-    max-width: 28ch;
     font-size: var(--step-font-2);
 }
 
-h4 {
+h3 {
     font-size: var(--step-font-1);
+}
+
+h4 {
+    font-size: var(--step-font--1);
 }
 
 ul,

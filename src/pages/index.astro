@@ -33,13 +33,13 @@ const sortedCourses = courses
 				Staff Design Engineer located in Portland, OR. Professionally building on the web since 2017.
 			</p>
 			<p style="--flow-space: var(--space-l);">
-			    <b>Currently: </b> eBay's Design System, <a class="no-wrap" href="https://playbook.ebay.com/">Evo. 🛍️</a>
+			    <b>Currently: </b> eBay's Design System, <a class="no-wrap" href="https://playbook.ebay.com/"><b>Evo. 🛍️</b></a>
 			</p>
 			<p style="--flow-space: var(--space-xs);">
-				<b>Previously:</b> Web Performance at <a class="no-wrap" href="www.rei.com">REI. 🌲</a>
+				<b>Previously:</b> Web Performance at <a class="no-wrap" href="www.rei.com"><b>REI. 🌲</b></a>
 			</p>
 			<p style="--flow-space: var(--space-xs);">
-				<b>Previously:</b> Account dashboard redesign at <a class="no-wrap" href="www.usaa.com">USAA. 🦅</a>
+				<b>Previously:</b> Account dashboard redesign at <a class="no-wrap" href="www.usaa.com"><b>USAA. 🦅</b></a>
 			</p>
 		</section>
 		<h2>Blog</h2>
@@ -58,7 +58,8 @@ const sortedCourses = courses
 		    {
 				sortedCourses.map((course) => (
 				    <li class="flow">
-						<a href={course.data.url}>{course.data.name}</a><span> by {course.data.author}</span>
+						<a href={course.data.url}>{course.data.name}</a>
+						<span style="font-size: var(--step-font--1);"> by {course.data.author}</span>
 						<p  style="--flow-space: var(--space-2xs);"><Status status={course.data.status} /></p>
 					</li>
 				))
