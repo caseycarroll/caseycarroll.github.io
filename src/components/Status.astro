@@ -4,7 +4,7 @@ interface Props {
 }
 
 const { status } = Astro.props;
-const statusMsg = status === 'in-progress' ? `✏️ in progress` : `✅ complete`
+const statusMsg = status === 'in-progress' ? `in progress` : `complete`
 ---
 
 <span class={`status ${status === 'in-progress' ? 'in-progress' : 'complete'}`}>
@@ -21,12 +21,12 @@ const statusMsg = status === 'in-progress' ? `✏️ in progress` : `✅ complet
     --complete-border-color: hsl(148deg, 40%, 60%);
     --complete-font-color: hsl(148deg, 20%, 25%);
     border: 1px solid;
-    border-radius: 10px;
+    border-radius: 12px;
     padding: 0.2em 0.7em;
     background-color: var(--status-bg-color);
     border-color: var(--status-border-color);
     color: var(--status-font-color);
-    font-size: var(--step-font--1);
+    font-size: var(--step-font--2);
     font-variation-settings: "ROND" 100;
     letter-spacing: 0.01em;
     font-weight: 500;
