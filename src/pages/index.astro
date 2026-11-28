@@ -59,7 +59,7 @@ const sortedCourses = courses
 				sortedCourses.map((course) => (
 				    <li class="flow">
 						<a href={course.data.url}>{course.data.name}</a><span> by {course.data.author}</span>
-						<p><Status status={course.data.status} /></p>
+						<p  style="--flow-space: var(--space-2xs);"><Status status={course.data.status} /></p>
 					</li>
 				))
 			}
@@ -69,11 +69,9 @@ const sortedCourses = courses
 
 <style>
 	.subheader {
-		font-style: italic;
-		display: block;
 		font-size: var(--step-font--1);
 		font-weight: normal;
 		color: var(--color-dark-lighter);
-		--flow-space: var(--space-xs);
+		--flow-space: var(--space-2xs);
 	}
 </style>
