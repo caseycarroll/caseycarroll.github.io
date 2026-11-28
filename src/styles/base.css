@@ -52,7 +52,7 @@ body {
     border-top-style: solid;
     background: var(--color-light);
     color: var(--color-dark);
-    padding-inline: 2em;
+    padding-inline: var(--space-s);
     font-family: system-ui;
     font-size: var(--step-font-0);
     line-height: 1.6;
