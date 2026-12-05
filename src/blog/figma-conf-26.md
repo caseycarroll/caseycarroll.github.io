@@ -29,4 +29,4 @@ I came to the Design System workshop with a iron-clad opinion that the Design Sy
 
 > Control is at odds with innovation.
 
-Building a strong design system is more complex than I thought. You won't get far being a Design System cop. Building trust the people who use your system is a complex process. My opinion on enforcement has been flipped on its head, and it's not quite clear what the exact alternative steps should be. Systems are organic and evolve based on the conditions around it. An "ideal" world where everyone follows the rules probably isn't a world I want to live in. 
+Building a strong design system is more complex than I thought. You won't get far being a Design System cop. Building trust with the people who use your system is a complex process. My opinion on enforcement has been flipped on its head, and it's not quite clear what the exact alternative steps should be. Systems are organic and evolve based on the conditions around it. An "ideal" world where everyone follows the rules probably isn't a world I want to live in.
