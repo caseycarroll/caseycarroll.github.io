@@ -1,5 +1,5 @@
 {
-  "name": "",
+  "name": "caseycarroll.github.io",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -9,7 +9,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "allo-font": "^1.0.3",
     "astro": "^7.0.6"
   }
 }
