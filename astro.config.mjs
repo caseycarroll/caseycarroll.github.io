@@ -10,7 +10,8 @@ export default defineConfig({
     cssVariable: "--font-allo",
     options: {
       variants: [{
-        src: ['./src/assets/fonts/AlloVariable-500to700-Round75-Text.woff2']
+        src: ['./src/assets/fonts/AlloVariable-500to700-Round75-Text.woff2'],
+        weight: "500 700"
       }]
     }
   }]
