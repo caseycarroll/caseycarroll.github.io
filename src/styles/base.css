@@ -63,7 +63,7 @@ h1,
 h2,
 h3,
 h4 {
-    font-family: var(--font-family-allo);
+    font-family: var(--font-allo);
     font-weight: 600;
     line-height: 1.1;
     text-wrap: balance;
