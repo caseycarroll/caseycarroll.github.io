@@ -11,7 +11,8 @@ export default defineConfig({
     options: {
       variants: [{
         src: ['./src/assets/fonts/AlloVariable-500to700-Round75-Text.woff2'],
-        weight: "500 700"
+        weight: "500 700",
+        display: "block"
       }]
     }
   }]
