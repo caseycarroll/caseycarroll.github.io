@@ -1,54 +1,52 @@
 ---
 interface Props {
-	status: 'in-progress' | 'complete'
+    status: "in-progress" | "complete";
 }
 
 const { status } = Astro.props;
-const statusMsg = status === 'in-progress' ? `in progress` : `complete`
+const statusMsg = status === "in-progress" ? `in progress` : `complete`;
 ---
 
 <span>
-    <span class="status">
-        {statusMsg}
-    </span>
+    <span class="status">{statusMsg}</span>
 </span>
 
 <style define:vars={{ status }}>
-.status {
-    --in-progress-bg-color: hsl(55deg 80% 90%);
-    --in-progress-border-color: hsl(55deg 80% 40%);
-    --in-progress-font-color: hsl(55deg 20% 30%);
-    --complete-bg-color: hsl(148deg, 40%, 80%);
-    --complete-border-color: hsl(148deg, 40%, 40%);
-    --complete-font-color: hsl(148deg, 20%, 25%);
+    .status {
+        --in-progress-bg-color: hsl(55deg 80% 90%);
+        --in-progress-border-color: hsl(55deg 80% 40%);
+        --in-progress-font-color: hsl(55deg 20% 30%);
+        --complete-bg-color: hsl(148deg, 40%, 80%);
+        --complete-border-color: hsl(148deg, 40%, 40%);
+        --complete-font-color: hsl(148deg, 20%, 25%);
 
-    background-color: var(--status-bg-color, hsl(0deg, 0%, 85%));
-    border-color: var(--status-border-color, hsl(0deg, 0%, 30%));
-    color: var(--status-font-color, hsl(0deg, 0%, 10%));
+        background-color: var(--status-bg-color, hsl(0deg, 0%, 85%));
+        border-color: var(--status-border-color, hsl(0deg, 0%, 30%));
+        color: var(--status-font-color, hsl(0deg, 0%, 10%));
 
-    border-width: 1px;
-    border-style: solid;
-    border-radius: 12px;
-    padding: 0.2em 0.7em;
-    font-family: var(--font-family-allo);
-    font-size: var(--step-font--2);
-    letter-spacing: 0.01em;
-    font-weight: 500;
-    display: inline-block;
-}
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 12px;
+        padding: 0.2em 0.7em;
+        font-family: var(--font-allo);
+        font-size: var(--step-font--2);
+        letter-spacing: 0.01em;
+        font-weight: 500;
+        display: inline-block;
+    }
 
-@container style(--status: complete) {
-	.status {
-		--status-bg-color: var(--complete-bg-color);
-		--status-border-color: var(--complete-border-color);
-		--status-font-color: var(--complete-font-color);
-	}
-}
-@container style(--status: in-progress) {
-	.status {
-    	--status-bg-color: var(--in-progress-bg-color);
-        --status-border-color: var(--in-progress-border-color);
-        --status-font-color: var(--in-progress-font-color);
-	}
-}
+    @container style(--status: complete) {
+        .status {
+            --status-bg-color: var(--complete-bg-color);
+            --status-border-color: var(--complete-border-color);
+            --status-font-color: var(--complete-font-color);
+        }
+    }
+    @container style(--status: in-progress) {
+        .status {
+            --status-bg-color: var(--in-progress-bg-color);
+            --status-border-color: var(--in-progress-border-color);
+            --status-font-color: var(--in-progress-font-color);
+        }
+    }
 </style>

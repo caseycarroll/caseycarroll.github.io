@@ -9,7 +9,6 @@
     --color-primary-light: rgb(209 239 239);
     --transparent-primary-color: rgb(0, 128, 128, 0.5);
     --transparent-secondary-color: rgb(211, 99, 247, 0.5);
-    --font-family-allo: 'Allo', system-ui;
     --step-font--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
     --step-font--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
     --step-font-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
@@ -71,7 +70,7 @@ h4 {
 }
 
 b {
-    font-family: var(--font-family-allo);
+    font-family: var(--font-allo);
     color: var(--color-dark-lighter);
 }
 
