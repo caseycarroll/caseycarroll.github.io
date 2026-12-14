@@ -4,6 +4,8 @@ import "../styles/reset.css";
 import "../styles/base.css";
 import "../styles/variables.css";
 import "../styles/utilities.css";
+import GithubSVG from '../assets/logos/github.svg';
+import BlueskySVG from '../assets/logos/bluesky.svg';
 ---
 
 <!doctype html>
@@ -33,7 +35,12 @@ import "../styles/utilities.css";
         }
 
         footer > div {
-            padding-block: var(--spacing-3);
+            padding-block: var(--spacing-4);
+        }
+
+        footer svg {
+            height: 24px;
+            aspect-ratio: 1 / 1;
         }
     </style>
     <footer>
@@ -41,6 +48,14 @@ import "../styles/utilities.css";
             <div>
                 <p>This website is made by Casey Carroll.</p>
                 <p>Built with Astro, hosted on Github Pages.</p>
+            </div>
+            <div class="cluster" aria-label="Casey's github profile">
+                <a href="https://github.com/caseycarroll">
+                    <GithubSVG />
+                </a>
+                <a href="https://bsky.app/profile/caseycarroll.github.io" aria-label="Casey's Bluesky profile">
+                    <BlueskySVG />
+                </a>
             </div>
         </div>
     </footer>

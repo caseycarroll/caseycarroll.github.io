@@ -42,6 +42,11 @@ h2 {
     margin-block-start: var(--flow);
 }
 
+.cluster {
+    display: flex;
+    gap: var(--spacing-1);
+}
+
 .stack-l > * + * {
     margin-block-start: var(--spacing-5);
 }
@@ -56,4 +61,10 @@ h2 {
 
 .text-center {
     text-align: center;
+}
+
+.repel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
