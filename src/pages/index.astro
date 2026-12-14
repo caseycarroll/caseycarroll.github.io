@@ -1,15 +1,23 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro'
 import EbaySVG from '../assets/logos/ebay.svg'
 import ReiSVG from '../assets/logos/rei.svg'
 import UsaaSVG from '../assets/logos/usaa.svg'
+import avi from '../assets/avi.jpg'
 ---
 <Layout>
     <div class="stack-l">
         <div class="stack">
-            <div>
-                <h1>Casey Carroll</h1>
-                <p style="font-family: var(--font-allo);">Staff Design Engineer • Portland, OR</p>
+            <div class="repel">
+                <div>
+                    <h1>Casey Carroll</h1>
+                    <p style="font-family: var(--font-allo);">Staff Design Engineer • Portland, OR</p>
+                </div>
+                <style>
+                    .avatar { border-radius: 50%; width: 40px; height: 40px; }
+                </style>
+                <Image src={avi} alt="Avatar of Casey" width="80px" height="80px" class="avatar" />
             </div>
             <p style="--flow: var(--spacing-2-5);">
                 I'm a web developer, cyclist and coffee dork living in the PNW.
