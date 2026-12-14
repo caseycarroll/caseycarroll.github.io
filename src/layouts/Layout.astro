@@ -1,10 +1,9 @@
 ---
 import { Font } from "astro:assets";
 import "../styles/reset.css";
-import "../styles/utilities.css";
 import "../styles/base.css";
-import Footer from "../components/Footer.astro";
-import Header from "../components/Header.astro";
+import "../styles/variables.css";
+import "../styles/utilities.css";
 ---
 
 <!doctype html>
@@ -19,14 +18,11 @@ import Header from "../components/Header.astro";
             rel="icon"
             href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚵‍♂️</text></svg>"
         />
-        <meta name="theme-color" content="rgb(0, 128, 128)" />
         <Font cssVariable="--font-allo" />
     </head>
     <body>
-        <Header />
-        <div class="max-width-container">
+        <main>
             <slot />
-            <Footer />
-        </div>
+        </main>
     </body>
 </html>
