@@ -25,4 +25,23 @@ import "../styles/utilities.css";
             <slot />
         </main>
     </body>
+    <style>
+        footer {
+            background-color: #EEEDE7;
+            border: 1px solid var(--color-text-secondary);
+            margin-block-start: var(--spacing-5);
+        }
+
+        footer > div {
+            padding-block: var(--spacing-3);
+        }
+    </style>
+    <footer>
+        <div class="repel">
+            <div>
+                <p>This website is made by Casey Carroll.</p>
+                <p>Built with Astro, hosted on Github Pages.</p>
+            </div>
+        </div>
+    </footer>
 </html>
