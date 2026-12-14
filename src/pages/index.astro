@@ -61,14 +61,10 @@ import ReiSVG from '../assets/logos/rei.svg'
 </Layout>
 
 <style>
-    .logo {
-        width: 96px;
-    }
-
     .cv-grid {
         display: grid;
-        grid-template-columns: auto 1fr;
+        grid-template-columns: minmax(64px, 1fr) 4fr;
         row-gap: var(--spacing-4);
-        column-gap: 72px;
+        column-gap: clamp(16px, 6vw, 72px);
     }
 </style>
