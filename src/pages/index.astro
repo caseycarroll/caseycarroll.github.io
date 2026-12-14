@@ -26,6 +26,21 @@ import avi from '../assets/avi.jpg'
         </div>
 
         <div class="cv-grid">
+            <style>
+                .line {
+                    height: 6px;
+                }
+                .line.blue {
+                    background-color: #8DBDDB;
+                    width: calc(100% + var(--gap));
+                }
+                .line.red {
+                    background-color: #E56E70;
+                }
+            </style>
+                <div class="line blue"></div>
+                <div class="line red"></div>
+
             <div>
                 <EbaySVG class="logo"/>
                 <p class="font-small text-center">2024 - Present</p>
@@ -87,6 +102,7 @@ import avi from '../assets/avi.jpg'
         display: grid;
         grid-template-columns: minmax(64px, 1fr) 4fr;
         row-gap: var(--spacing-4);
-        column-gap: clamp(16px, 6vw, 72px);
+        --gap: clamp(16px, 6vw, 72px);
+        column-gap: var(--gap);
     }
 </style>
