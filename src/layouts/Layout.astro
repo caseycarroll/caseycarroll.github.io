@@ -22,14 +22,14 @@ import "../styles/utilities.css";
     </head>
     <body>
         <main>
-            <slot />
+            <div class="main-content-column">
+                <slot />
+            </div>
         </main>
     </body>
     <style>
         footer {
-            background-color: #EEEDE7;
-            border: 1px solid var(--color-text-secondary);
-            margin-block-start: var(--spacing-5);
+            border-block-start: 1px solid var(--color-text-secondary);
         }
 
         footer > div {
@@ -37,7 +37,7 @@ import "../styles/utilities.css";
         }
     </style>
     <footer>
-        <div class="repel">
+        <div class="repel main-content-column">
             <div>
                 <p>This website is made by Casey Carroll.</p>
                 <p>Built with Astro, hosted on Github Pages.</p>
