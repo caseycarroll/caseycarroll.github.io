@@ -2,10 +2,13 @@
 import { Font } from "astro:assets";
 import "../styles/reset.css";
 import "../styles/base.css";
-import "../styles/variables.css";
+import "../styles/repel.css";
+import "../styles/stack.css";
+import "../styles/cluster.css";
 import "../styles/utilities.css";
-import GithubSVG from '../assets/logos/github.svg';
-import BlueskySVG from '../assets/logos/bluesky.svg';
+import "../styles/variables.css";
+import GithubSVG from "../assets/logos/github.svg";
+import BlueskySVG from "../assets/logos/bluesky.svg";
 ---
 
 <!doctype html>
@@ -53,7 +56,10 @@ import BlueskySVG from '../assets/logos/bluesky.svg';
                 <a href="https://github.com/caseycarroll">
                     <GithubSVG />
                 </a>
-                <a href="https://bsky.app/profile/caseycarroll.github.io" aria-label="Casey's Bluesky profile">
+                <a
+                    href="https://bsky.app/profile/caseycarroll.github.io"
+                    aria-label="Casey's Bluesky profile"
+                >
                     <BlueskySVG />
                 </a>
             </div>

@@ -6,7 +6,7 @@
     --spacing-3: 32px;
     --spacing-4: 48px;
     --spacing-5: 64px;
-    --flow: var(--spacing-2);
+    --space: var(--spacing-2);
     --color-bg: #F3F2EE;
     --color-text: #2B2308;
     --color-text-secondary: #8D897A;
