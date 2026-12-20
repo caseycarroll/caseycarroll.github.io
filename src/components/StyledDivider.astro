@@ -1,19 +1,10 @@
----
-interface Props {
-    columnGap: string;
-}
-
-// used to span first line across column gap
-const { columnGap } = Astro.props;
----
-
-<style define:vars={{ gap: columnGap }}>
+<style>
     .line {
         height: 6px;
     }
     .line.blue {
         background-color: #8dbddb;
-        width: calc(100% + var(--gap));
+        width: calc(100% + var(--column-gap));
     }
     .line.red {
         background-color: #e56e70;
