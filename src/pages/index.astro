@@ -1,80 +1,100 @@
 ---
-import Layout from '../layouts/Layout.astro'
-import Avatar from '../components/Avatar.astro'
-import EbaySVG from '../assets/logos/ebay.svg'
-import ReiSVG from '../assets/logos/rei.svg'
-import UsaaSVG from '../assets/logos/usaa.svg'
-import StyledDivider from '../components/StyledDivider.astro';
+import Layout from "../layouts/Layout.astro";
+import Avatar from "../components/Avatar.astro";
+import EbaySVG from "../assets/logos/ebay.svg";
+import ReiSVG from "../assets/logos/rei.svg";
+import UsaaSVG from "../assets/logos/usaa.svg";
+import StyledDivider from "../components/StyledDivider.astro";
 ---
+
 <Layout>
     <div class="stack-l">
         <div class="stack">
-            <div class="repel">
+            <div class="repel allo-font">
                 <div>
                     <h1>Casey Carroll</h1>
-                    <p style="font-family: var(--font-allo);">Staff Design Engineer • Portland, OR</p>
+                    <p>Staff Design Engineer • Portland, OR</p>
                 </div>
                 <Avatar />
             </div>
             <p style="--flow: var(--spacing-2-5);">
                 I'm a web developer, cyclist and coffee dork living in the PNW.
-                I'm obsessed with web performance, have a knack for web accessibility and love writing CSS.
+                I'm obsessed with web performance, have a knack for web
+                accessibility and love writing CSS.
             </p>
         </div>
 
         <div class="cv-grid">
             <StyledDivider />
-
             <div>
-                <EbaySVG class="logo"/>
+                <EbaySVG class="logo" />
                 <p class="font-small text-center">2024 - Present</p>
             </div>
             <div class="stack">
                 <h2>Staff Design Engineer</h2>
                 <p>
-                    eBay's design system, Evo, is newer than you might think! I joined the Design System team about 2 years after Evo launched.
-                    The rollout was ambitious and started with documentation and designs. As the code caught up, things drifted.
-                    I'm partnering with engineers and designers to bring design, documentation and code into alignment so the system is
-                    easier to use. We believe a great design system doesn't require a mandate to use it, so we're putting a ton of effort into
-                    making the system a no-brainer for people and agents at eBay.
+                    eBay's design system, Evo, is newer than you might think! I
+                    joined the Design System team about 2 years after Evo
+                    launched. The rollout was ambitious and started with
+                    documentation and designs. As the code caught up, things
+                    drifted. I'm partnering with engineers and designers to
+                    bring design, documentation and code into alignment so the
+                    system is easier to use. We believe a great design system
+                    doesn't require a mandate to use it, so we're putting a ton
+                    of effort into making the system a no-brainer for people and
+                    agents at eBay.
                 </p>
                 <h2>Member of Technical Staff • Fashion Focus Category</h2>
                 <p>
-                    My career at eBay started in the "Focus Categories" org, under fashion. I was hired as a senior engineer to build out the
-                    beginnings of eBay's Fashion shopping personalization initiative. Around this time a new platform for building web experiences
-                    was introduced. I added foundational capabilities to this platform and helped drive an initiative to identify critical performance
-                    issues in the new platform.
+                    My career at eBay started in the "Focus Categories" org,
+                    under fashion. I was hired as a senior engineer to build out
+                    the beginnings of eBay's Fashion shopping personalization
+                    initiative. Around this time a new platform for building web
+                    experiences was introduced. I added foundational
+                    capabilities to this platform and helped drive an initiative
+                    to identify critical performance issues in the new platform.
                 </p>
                 <p>
-                    I inherited a monorepo of 160 UI components with a CI wait time of 2 <b>hours</b> at p90. Now that repo's CI takes no more than 3 <b>minutes.</b>
+                    I inherited a monorepo of 160 UI components with a CI wait
+                    time of 2 <b>hours</b> at p90. Now that repo's CI takes no
+                    more than 3 <b>minutes.</b>
                 </p>
             </div>
             <div>
-                <ReiSVG class="logo"/>
+                <ReiSVG class="logo" />
                 <p class="font-small text-center">2022 - 2024</p>
             </div>
             <div class="stack">
                 <h2>Web Performance Engineer</h2>
                 <p>
-                    After the introduction of Core Web Vitals in 2020, REI saw the importance of speed in e-commerce. I helped identify critical
-                    bottlenecks in REI's web architecture. REI's LCP and FCP measurements improved over 50% in the field. When INP was introduced in
-                    2024, I identified and eliminated a bottleneck plaguing all page clicks. This improved INP measurements by 60%.
+                    After the introduction of Core Web Vitals in 2020, REI saw
+                    the importance of speed in e-commerce. I helped identify
+                    critical bottlenecks in REI's web architecture. REI's LCP
+                    and FCP measurements improved over 50% in the field. When
+                    INP was introduced in 2024, I identified and eliminated a
+                    bottleneck plaguing all page clicks. This improved INP
+                    measurements by 60%.
                 </p>
                 <p>
-                    <a href="https://engineering.rei.com/web-performance/catch-the-wheel.html">Catching the Wheel - REI's Engineering Blog</a>
+                    <a href="https://engineering.rei.com/web-performance/catch-the-wheel.html">
+                        Catching the Wheel - REI's Engineering Blog
+                    </a>
                 </p>
             </div>
             <div>
-                <UsaaSVG class="logo"/>
+                <UsaaSVG class="logo" />
                 <p class="font-small text-center">2017 - 2022</p>
             </div>
             <div class="stack">
                 <h2>Web Software Engineer</h2>
                 <p>
-                    I worked closely with the Design System team to redesign the account dashboard for USAA members.
-                    We brought the next version of USAA's design language to life. This is where my passion for performance began.
-                    I noticed our choice of React hurt the experience for USAA members in the margins. I implemented performance budgets
-                    and optimizations to mitigate the impact.
+                    I worked closely with the Design System team to redesign the
+                    account dashboard for USAA members. We brought the next
+                    version of USAA's design language to life. This is where my
+                    passion for performance began. I noticed our choice of React
+                    hurt the experience for USAA members in the margins. I
+                    implemented performance budgets and optimizations to
+                    mitigate the impact.
                 </p>
             </div>
         </div>
