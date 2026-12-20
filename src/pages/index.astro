@@ -4,6 +4,7 @@ import Avatar from '../components/Avatar.astro'
 import EbaySVG from '../assets/logos/ebay.svg'
 import ReiSVG from '../assets/logos/rei.svg'
 import UsaaSVG from '../assets/logos/usaa.svg'
+import StyledDivider from '../components/StyledDivider.astro';
 ---
 <Layout>
     <div class="stack-l">
@@ -22,20 +23,7 @@ import UsaaSVG from '../assets/logos/usaa.svg'
         </div>
 
         <div class="cv-grid">
-            <style>
-                .line {
-                    height: 6px;
-                }
-                .line.blue {
-                    background-color: #8DBDDB;
-                    width: calc(100% + var(--gap));
-                }
-                .line.red {
-                    background-color: #E56E70;
-                }
-            </style>
-                <div class="line blue"></div>
-                <div class="line red"></div>
+            <StyledDivider />
 
             <div>
                 <EbaySVG class="logo"/>
