@@ -15,25 +15,24 @@ const { Content } = await render(post);
 ---
 
 <Layout>
-    <div class="flow">
+    <div class="stack">
         <Content />
     </div>
 </Layout>
 
 <style is:global>
-    
     blockquote {
         position: relative;
-        padding-inline-start: var(--space-s);
-        padding-block: var(--space-m);
+        padding-inline-start: var(--spacing-2);
+        padding-block: var(--spacing-2);
         font-style: italic;
         &::before {
             position: absolute;
-            content: '';
+            content: "";
             top: 0;
             bottom: 0;
             left: 0;
-            border: 3px solid var(--transparent-secondary-color);
+            border: 3px solid #e56e70;
         }
     }
 </style>
