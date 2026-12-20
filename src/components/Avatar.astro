@@ -1,0 +1,9 @@
+---
+import { Image } from 'astro:assets';
+import avi from '../assets/avi.jpg'
+---
+<style>
+    .avatar { border-radius: 50%; width: 40px; height: 40px; }
+</style>
+
+<Image src={avi} alt="Avatar of Casey" width="80px" height="80px" class="avatar" />
